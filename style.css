@@ -1,5 +1,5 @@
 body {
-	background-color: #b8b8b8;
+	background-image: url("bg.jpg");
 }
 
 header {
@@ -12,9 +12,9 @@ footer {
 }
 
 p {
-	color: black;
+	color: white;
 	font-family: Comic Sans MS;
-	text-shadow: 2px 2px 3px red;
+	text-shadow: 2px 2px 3px blue;
 }
 
 button {
